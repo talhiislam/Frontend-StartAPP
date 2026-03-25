@@ -1,0 +1,146 @@
+.campsite__card {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.10);
+    background: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.campsite__card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+}
+
+.campsite__img {
+    position: relative;
+    height: 210px;
+    overflow: hidden;
+}
+
+.campsite__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.campsite__card:hover .campsite__img img {
+    transform: scale(1.06);
+}
+
+.campsite__type {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--primary-color);
+    color: #fff;
+    padding: 3px 12px;
+    border-radius: 50px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.campsite__rating {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(255,255,255,0.95);
+    color: var(--heading-color);
+    padding: 3px 10px;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.campsite__rating i {
+    color: var(--secondary-color);
+}
+
+.campsite__rating small {
+    color: var(--text-color);
+    font-weight: 400;
+}
+
+.campsite__info {
+    padding: 1rem 1.2rem 1.2rem;
+}
+
+.campsite__location {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.85rem;
+    color: var(--text-color);
+    margin-bottom: 6px;
+}
+
+.campsite__location i {
+    color: var(--primary-color);
+    font-size: 1rem;
+}
+
+.campsite__title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--heading-color);
+    margin-bottom: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.campsite__title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.campsite__title a:hover {
+    color: var(--primary-color);
+}
+
+.campsite__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #f1f1f1;
+    padding-top: 10px;
+}
+
+.campsite__price span {
+    font-size: 0.8rem;
+    color: var(--text-color);
+}
+
+.campsite__price strong {
+    font-size: 1.15rem;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.campsite__price small {
+    font-size: 0.8rem;
+    color: var(--text-color);
+}
+
+.campsite__btn {
+    background: var(--secondary-color);
+    color: #fff !important;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: background 0.3s;
+}
+
+.campsite__btn:hover {
+    background: var(--primary-color);
+}

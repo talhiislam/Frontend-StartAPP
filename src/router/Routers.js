@@ -1,5 +1,5 @@
-import React from "react"; 
-import {Routes, Route , Navigate} from 'react-router-dom'
+import React from "react";
+import { Routes, Route, Navigate } from 'react-router-dom'
 
 import Home from '../pages/Home';
 import Tours from "../pages/Tours";
@@ -7,18 +7,20 @@ import TourDetails from "../pages/TourDetails";
 import Login from "../pages/Login";
 import Register from "../pages/Register";
 import SearchResultList from "../pages/SearchResultList";
+import MapPage from "../pages/MapPage";
 
 const Router = () => {
-    return(
+    return (
         <Routes>
-            <Routes path='/' element={<Navigate to='/home'/>} />
-            <Router path='/home' element={<Home/>}/>
-            <Router path='/tours' element={<Tours/>}/>
-            <Router path='/tours/:is' element={<TourDetails/>}/>
-            <Router path='/login' element={<Login/>}/>
-            <Router path='/register' element={<Register/>}/>
-            <Router path='/tours/search' element={<SearchResultList/>}/>
-        </Routes> 
+            <Route path='/' element={<Navigate to='/home' />} />
+            <Route path='/home' element={<Home />} />
+            <Route path='/tours' element={<Tours />} />
+            <Route path='/tours/:id' element={<TourDetails />} />
+            <Route path='/login' element={<Login />} />
+            <Route path='/register' element={<Register />} />
+            <Route path='/tours/search' element={<SearchResultList />} />
+            <Route path='/map' element={<MapPage />} />
+        </Routes>
     )
 };
 

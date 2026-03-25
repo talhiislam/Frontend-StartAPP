@@ -1,34 +1,98 @@
+/* ===== HEADER BASE (solid white) ===== */
 .header {
     width: 100%;
     height: 80px;
-    line-height: 8px;
+    line-height: 80px;
+    background: #fff;
+    transition: box-shadow 0.4s ease;
+    z-index: 999;
 }
 
+/* ===== STICKY (after scroll) ===== */
+.sticky__header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 3px 3px 8px -3px #ddd;
+}
+
+/* Default nav links */
+.nav__item a {
+    text-decoration: none;
+    color: var(--heading-color);
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+.nav__item a:hover {
+    color: var(--secondary-color) !important;
+}
+
+.nav__item a.active__link {
+    color: var(--secondary-color) !important;
+    font-weight: 600;
+}
+
+/* Logo */
 .logo img {
-    width: 30%;
+    width: 150px;
+    height: auto;
+}
+
+/* Buttons */
+.nav__btns .secondary__btn {
+    background: transparent !important;
+    border: none !important;
+    font-weight: 500 !important;
+}
+
+.nav__btns .secondary__btn a {
+    text-decoration: none;
+    font-size: 1.1rem;
+    color: var(--heading-color);
+}
+
+.nav__btns .primary__btn {
+    background: var(--secondary-color) !important;
+    border: none !important;
+    border-radius: 50px !important;
+    padding: 0.4rem 1.5rem !important;
+}
+
+.nav__btns .primary__btn a {
+    color: #fff;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.nav__btns .primary__btn:hover {
+    background: var(--primary-color) !important;
+}
+
+/* Mobile menu toggle */
+.mobile__menu {
+    font-size: 1.3rem;
+    color: var(--heading-color);
+    display: none;
+    cursor: pointer;
 }
 
 .menu {
     margin-bottom: 0;
 }
 
-.nav__item a {
-    text-decoration: none;
-    color: var(--heading-color);
-    font-weight: 500;
-    font-size: 1.1rem;
-}
+@media (max-width: 992px) {
+    .navigation {
+        display: none;
+    }
 
-.nav__item a:hover {
-    color: inherit;
-}
+    .mobile__menu {
+        display: block;
+    }
 
-.nav__item a.active__link {
-    color: var(--secondary-color);
-}
-
-.mobile__menu {
-    font-size: 1.3rem;
-    color: var(--heading-color);
-    display: none;
+    .nav__btns {
+        display: none !important;
+    }
 }

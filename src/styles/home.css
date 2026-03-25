@@ -1,0 +1,371 @@
+/* ===== RESTORED HERO SECTION (Original) ===== */
+.hero__subtitle img {
+    width: 2.3rem;
+    height: 2.3rem;
+}
+
+.hero__content h1 {
+    font-size: 3.2rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    color: var(--heading-color);
+}
+
+.hero__content h1 .highlight {
+    color: var(--secondary-color);
+}
+
+.hero__content p {
+    font-size: 1.1rem;
+    color: var(--text-color);
+    line-height: 2rem;
+}
+
+.hero__img-box img,
+.hero__img-box video {
+    width: 100%;
+    height: 350px;
+    border-radius: 20px;
+    border: 1px solid var(--secondary-color);
+    object-fit: cover;
+    transition: transform 0.3s ease, margin 0.3s ease;
+}
+
+.hero__img-box:hover img,
+.hero__img-box:hover video {
+    transform: scale(1.05) translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero__content {
+    padding-top: 3.5rem;
+}
+
+.hero__img-box {
+    padding-top: 2rem;
+}
+
+/* ===== STATS SECTION ===== */
+.stats__section {
+    padding: 50px 0;
+    background: #f8f9fa;
+}
+
+.stat__card {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s;
+}
+
+.stat__card:hover {
+    transform: translateY(-4px);
+}
+
+.stat__card i {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    display: block;
+    margin-bottom: 0.7rem;
+}
+
+.stat__card h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--heading-color);
+    margin-bottom: 0.3rem;
+}
+
+.stat__card p {
+    color: var(--text-color);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* ===== SECTION COMMON ===== */
+.section__desc {
+    color: var(--text-color);
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+/* ===== ALGERIA CAMPSITES WITH MAP (in Maps Page now) ===== */
+.algeria__section {
+    padding: 60px 0;
+    background: #f0f4f4;
+    /* Subtle background difference */
+}
+
+.algeria__list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 550px;
+    overflow-y: auto;
+    padding-right: 15px;
+}
+
+.algeria__list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.algeria__list::-webkit-scrollbar-track {
+    background: #e1e9e9;
+    border-radius: 10px;
+}
+
+.algeria__list::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 10px;
+}
+
+.algeria__map {
+    position: relative;
+    height: 100%;
+}
+
+.algeria__map iframe {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.map__overlay__btn {
+    text-align: center;
+    width: 100%;
+}
+
+/* ===== FEATURED CAMPSITES ===== */
+.featured__section {
+    padding: 60px 0;
+}
+
+/* ===== CAMPING TOURS ===== */
+.tours__section {
+    padding: 60px 0;
+    background: #fffdf5;
+    /* Warm subtle background */
+}
+
+/* ===== CAMPING TYPES ===== */
+.types__section {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+.type__card__img {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 180px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.type__card__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.type__card__img:hover img {
+    transform: scale(1.08);
+}
+
+.type__card__overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(11, 39, 39, 0.95));
+    padding: 1.2rem;
+    color: #fff;
+    text-align: center;
+}
+
+.type__card__overlay span {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== DESTINATIONS ===== */
+.destinations__section {
+    padding: 60px 0;
+}
+
+.destination__card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 220px;
+    cursor: pointer;
+}
+
+.destination__card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.destination__card:hover img {
+    transform: scale(1.08);
+}
+
+.destination__overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(11, 39, 39, 0.85));
+    padding: 1.5rem 1rem 1rem;
+    color: #fff;
+}
+
+.destination__overlay h5 {
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 2px;
+    font-size: 1.1rem;
+}
+
+.destination__overlay span {
+    font-size: 0.82rem;
+    color: var(--secondary-color);
+    font-weight: 500;
+}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials__section {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+.testimonial__card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.8rem;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    height: 100%;
+    transition: transform 0.3s;
+}
+
+.testimonial__card:hover {
+    transform: translateY(-4px);
+}
+
+.testimonial__card .stars {
+    margin-bottom: 1rem;
+}
+
+.testimonial__card .stars i {
+    color: var(--secondary-color);
+    font-size: 1.1rem;
+}
+
+.testimonial__card p {
+    color: var(--text-color);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 1.4rem;
+    font-style: italic;
+}
+
+.testimonial__author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.testimonial__author img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--secondary-color);
+}
+
+.testimonial__author h6 {
+    margin: 0;
+    font-weight: 700;
+    color: var(--heading-color);
+    font-size: 0.95rem;
+}
+
+.testimonial__author small {
+    color: var(--text-color);
+    font-size: 0.8rem;
+}
+
+.testimonial__author small i {
+    color: var(--primary-color);
+}
+
+/* ===== CTA SECTION ===== */
+.cta__section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--heading-color) 0%, #163e3e 100%);
+    text-align: center;
+}
+
+.cta__section h2 {
+    color: #fff;
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.cta__section p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.05rem;
+    max-width: 560px;
+    margin: 0 auto 2rem;
+    line-height: 1.7;
+}
+
+.cta__btn {
+    background: var(--secondary-color);
+    color: #fff;
+    border: none;
+    padding: 0.85rem 2.2rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s, transform 0.3s;
+    font-family: var(--font-name);
+}
+
+.cta__btn:hover {
+    background: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .type__card {
+        padding: 1.2rem 0.5rem;
+    }
+
+    .destination__card {
+        height: 180px;
+    }
+
+    .algeria__list {
+        max-height: none;
+        overflow-y: visible;
+        padding-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .algeria__map iframe {
+        min-height: 350px !important;
+    }
+}
